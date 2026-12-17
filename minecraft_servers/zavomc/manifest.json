@@ -1,0 +1,18 @@
+{
+  "server_name": "zavomc",
+  "nice_name": "ZavoMC",
+  "direct_ip": "zavomc.de",
+  "supported_languages": ["de"],
+  "social": {
+    "discord": "https://discord.gg/Hv7tStJkhN",
+    "tiktok": "https://www.tiktok.com/@zavomc.de"
+  },
+  "location": {
+    "country": "Germany",
+    "country_code": "DE"
+  },
+    "discord": {
+        "server_id": 1572255072275140801,
+        "rename_to_minecraft_name": false
+    }
+}
